@@ -1,0 +1,26 @@
+# Week 12 Day 3-4 final experiment suite.
+episodes_per_policy_scenario: 200
+seed: 20260530
+policies:
+  - no_quote
+  - random
+  - tight_spread
+  - fixed_spread
+  - wide_spread
+  - inventory_aware
+  - risk_guard
+scenarios:
+  - base
+  - high_vol
+  - low_fill
+  - wide_spread
+  - high_inventory_cost
+primary_metrics:
+  - mean_reward
+  - std_reward
+  - p05_reward
+  - mean_final_wealth
+  - mean_fills
+  - mean_abs_inventory
+  - mean_wealth_drawdown
+  - mean_liquidation_penalty

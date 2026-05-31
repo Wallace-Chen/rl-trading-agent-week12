@@ -1,0 +1,12 @@
+# Default PPO settings for the Week 12 project refactor.
+gamma: 0.99
+gae_lambda: 0.95
+learning_rate: 0.0005
+updates: 80
+episodes_per_update: 4
+ppo_epochs: 4
+minibatch_size: 128
+clip_coef: 0.20
+value_coef: 0.50
+entropy_coef: 0.02
+seed: 91000
